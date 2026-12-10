@@ -1,0 +1,11 @@
+{
+  "name": "triageassist",
+  "version": "6.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node js/tests.js",
+    "start": "python -m http.server 8000",
+    "check": "node --check js/app.js && node --check js/translations.js && node --check js/nlp-engine.js && node --check js/triage-engine.js && node --check js/voice.js && node --check js/utilities.js && node --check js/tests.js"
+  }
+}
